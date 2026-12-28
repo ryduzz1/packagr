@@ -2,16 +2,13 @@
 
 # Packagr
 
-[![After Effects](https://img.shields.io/badge/After%20Effects-Plugin-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)](https://www.adobe.com/products/aftereffects.html)
-[![Version](https://img.shields.io/badge/Version-0.1.0-111827?style=for-the-badge)](https://github.com/ryduzz1/Packagr)
+Collects and relinks an After Effects project's files into one clean folder.
 
-An After Effects CEP extension for automatically organizing, consolidating, and relinking project assets into a clean self-contained folder structure.
-
-Created by `ryduzz`.
+![After Effects: Extension](https://img.shields.io/badge/After%20Effects-Extension-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white) ![Version: 0.1.0](https://img.shields.io/badge/Version-0.1.0-111827?style=for-the-badge)
 
 </div>
 
-## What It Does
+## What it does
 
 `Packagr` is a project packaging utility for After Effects focused on keeping every `.aep` and its imported media in one predictable place.
 
@@ -42,7 +39,7 @@ It creates a Packagr project folder beside the current After Effects project, mo
 - Optional setting to convert saved non-Packagr projects into Packagr projects automatically
 - Shared settings between the panel and startup watcher
 
-## Build And Package
+## Build and package
 
 Build the CEP extension folder:
 
@@ -78,7 +75,7 @@ The local install command copies `dist/Packagr` to `~/Library/Application Suppor
 
 The ZXP script uses `/Users/ryder/Desktop/zxp-sign/ZXPSignCmd` and `certs/Packagr.p12` by default. Override those paths with `ZXP_SIGN_CMD` or `ZXP_CERT` if needed. To timestamp the signature, pass `ZXP_TSA_URL`.
 
-## Manual CEP Install
+## Manual CEP install
 
 For local testing on macOS, run `npm run install:cep`.
 
@@ -91,7 +88,7 @@ Common extension directories:
 
 After copying the folder, restart After Effects and open `Window > Extensions > Packagr`.
 
-## Unsigned Extension Setup
+## Unsigned extension setup
 
 If installing from the zip instead of a signed ZXP, enable unsigned CEP extensions before After Effects will load the panel.
 
